@@ -1,1 +1,1 @@
-[Fall of the ivy league visualized](blob:null/3e979917-11aa-4c4d-917a-8a4216e7462e)
+[Fall of the ivy league visualized](https://github.com/rymuelle/cfb/blob/main/output/images/fall_ivy_rise_new_blood.pdf)
